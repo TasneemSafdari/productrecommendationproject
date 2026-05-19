@@ -1,0 +1,11 @@
+product_id,product_name,category,description,image_url
+1,Wireless Mouse,Electronics,Ergonomic wireless mouse,images/mouse.jpg
+2,Gaming Keyboard,Electronics,RGB mechanical keyboard,images/keyboard.jpg
+3,Running Shoes,Fashion,Comfortable sports shoes,images/shoes.jpg
+4,Bluetooth Speaker,Electronics,Portable speaker with bass,images/speaker.jpg
+5,Smart Watch,Electronics,Fitness tracking smartwatch,images/watch.jpg
+6,Backpack,Fashion,Waterproof travel backpack,images/backpack.jpg
+7,Laptop Stand,Accessories,Adjustable aluminum stand,images/stand.jpg
+8,Headphones,Electronics,Noise cancelling headphones,images/headphones.jpg
+9,T-shirt,Fashion,Cotton casual t-shirt,images/tshirt.jpg
+10,Coffee Mug,Home,Ceramic printed coffee mug,images/mug.jpg

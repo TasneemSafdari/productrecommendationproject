@@ -1,0 +1,6 @@
+product_id,product_name,category,description,image_url,combined_features
+6,Backpack,Fashion,Waterproof travel backpack,images/backpack.jpg,Fashion Waterproof travel backpack
+9,T-shirt,Fashion,Cotton casual t-shirt,images/tshirt.jpg,Fashion Cotton casual t-shirt
+1,Wireless Mouse,Electronics,Ergonomic wireless mouse,images/mouse.jpg,Electronics Ergonomic wireless mouse
+2,Gaming Keyboard,Electronics,RGB mechanical keyboard,images/keyboard.jpg,Electronics RGB mechanical keyboard
+4,Bluetooth Speaker,Electronics,Portable speaker with bass,images/speaker.jpg,Electronics Portable speaker with bass
